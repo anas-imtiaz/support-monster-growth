@@ -24,14 +24,14 @@ Open `index.html` directly in Chrome, or use VS Code / Cursor Live Server. For a
 python -m http.server 8080
 ```
 
-Open [http://localhost:8080/](http://localhost:8080/). No npm installation or build is needed. Internet access is required for Google Fonts and external product experiences. Screenshots are offline previews with fallback fonts.
+Open [https://support-monster-growth.vercel.app/](https://support-monster-growth.vercel.app/). No npm installation or build is needed. Internet access is required for Google Fonts and external product experiences. Screenshots are offline previews with fallback fonts.
 
 ## Deploy to Vercel
 
 1. Confirm permission to publish the supplied assets, brand and summarized GSC findings. Do not publish raw CSVs or credentials.
 2. Push the contents of this folder to a public GitHub repository, then import it into Vercel.
 3. Set Framework Preset to **Other**, Root Directory to the repository root, leave Build Command empty, and use `.` as Output Directory (the folder containing index.html). No install command is needed.
-4. Once the real public HTTPS URL is known, replace `http://localhost:8080` in `index.html` and `sitemap.xml` with the deployment origin, commit and redeploy. The assessment page lives at `/`; its proposed production path remains `/managed-ai-customer-support/`.
+4. Once the real public HTTPS URL is known, replace `https://support-monster-growth.vercel.app` in `index.html` and `sitemap.xml` with the deployment origin, commit and redeploy. The assessment page lives at `/`; its proposed production path remains `/managed-ai-customer-support/`.
 5. Keep `noindex, follow` by default to avoid a competing indexed prototype. If Bykea authorizes an indexable assessment, change the robots meta tag in `index.html` to `index, follow` and append `Sitemap: https://YOUR-DOMAIN/sitemap.xml` to `robots.txt`, using the real domain. This affects Lighthouse SEO. Do not submit the preview sitemap to search engines without approval.
 6. For an approved dedicated 30-minute Calendly event, update all `https://calendly.com/maayr` links in `index.html` to the verified event URL and change `data-booking-verified="false"` to `true` on the HTML element. Otherwise retain the generic classification.
 

@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://support-monster-growth.vercel.app/sitemap.xml
