@@ -1,0 +1,101 @@
+/* Shared header: declarations extracted from the supplied navigation markup.
+   Dark theme and mobile overrides remain in the existing stylesheets. */
+
+.mg-header > nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 48px;
+  background: rgba(255,255,255,0.85);
+  backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid var(--border);
+}
+
+.mg-header > nav > a {
+  display: flex;
+  align-items: center;
+}
+
+.mg-header > nav > a > img {
+  height: 32px;
+  width: auto;
+  object-fit: contain;
+}
+
+.mg-header .sm-nav-links-desktop {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.mg-header .sm-nav-links-desktop .sm-nav-link {
+  font-size: var(--fs-14);
+  font-weight: 600;
+  color: var(--fg-2);
+  text-decoration: none;
+}
+
+.mg-header .sm-nav-links-desktop .sm-btn-primary {
+  padding: 10px 20px;
+  border-radius: var(--r-pill);
+  background: var(--grad-primary);
+  color: var(--fg-on-primary);
+  font-weight: 700;
+  font-size: var(--fs-14);
+  box-shadow: var(--shadow-fab);
+  text-decoration: none;
+}
+
+.mg-header #nav-hamburger {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  cursor: pointer;
+}
+
+.mg-header #nav-hamburger span {
+  width: 18px;
+  height: 2px;
+  background: var(--fg-1);
+  display: block;
+}
+
+body.mg-page .mg-header #mobile-menu {
+  position: fixed;
+  inset: 0;
+  top: 66px;
+  background: var(--surface);
+  z-index: 49;
+  padding: 24px 20px;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: var(--shadow-lifted);
+}
+
+.mg-header #mobile-menu > a:not(.sm-btn-primary) {
+  font-size: var(--fs-17);
+  font-weight: 600;
+  color: var(--fg-1);
+  text-decoration: none;
+}
+
+.mg-header #mobile-menu > .sm-btn-primary {
+  padding: 14px 20px;
+  border-radius: var(--r-pill);
+  background: var(--grad-primary);
+  color: var(--fg-on-primary);
+  font-weight: 700;
+  font-size: var(--fs-17);
+  text-align: center;
+  box-shadow: var(--shadow-fab);
+  text-decoration: none;
+}

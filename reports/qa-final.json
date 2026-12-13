@@ -1,0 +1,88 @@
+{
+  "scope": "Offline Chromium DOM QA with inlined local assets, fallback fonts and synthetic provider messages; no actual bookings/calls, no production verification or Lighthouse.",
+  "seo_static_checks": [
+    "single H1",
+    "semantic landmarks",
+    "unique IDs",
+    "local links and assets",
+    "image alt and dimensions",
+    "four JSON-LD types parse",
+    "visible FAQ matches schema",
+    "canonical/OG/sitemap consistency",
+    "robots mode consistency"
+  ],
+  "results": [
+    {
+      "viewport": "320x800",
+      "initial": {
+        "width": 320,
+        "inner": 320,
+        "cls": 0,
+        "broken": 0
+      },
+      "booking_classification": "booking_completed_unclassified",
+      "synthetic_message_deduplication": "pass",
+      "wrong_origin_source_rejection": "pass",
+      "campaign_allowlist_and_pii_exclusion": "pass",
+      "keyboard_menu_dialog": "pass",
+      "local_intent_events": "pass",
+      "callback_adapter_deduplication": "pass",
+      "uncaught_js_errors": [],
+      "status": "pass"
+    },
+    {
+      "viewport": "390x844",
+      "initial": {
+        "width": 390,
+        "inner": 390,
+        "cls": 0,
+        "broken": 0
+      },
+      "booking_classification": "booking_completed_unclassified",
+      "synthetic_message_deduplication": "pass",
+      "wrong_origin_source_rejection": "pass",
+      "campaign_allowlist_and_pii_exclusion": "pass",
+      "keyboard_menu_dialog": "pass",
+      "local_intent_events": "pass",
+      "callback_adapter_deduplication": "pass",
+      "uncaught_js_errors": [],
+      "status": "pass"
+    },
+    {
+      "viewport": "768x1024",
+      "initial": {
+        "width": 768,
+        "inner": 768,
+        "cls": 0,
+        "broken": 0
+      },
+      "booking_classification": "booking_completed_unclassified",
+      "synthetic_message_deduplication": "pass",
+      "wrong_origin_source_rejection": "pass",
+      "campaign_allowlist_and_pii_exclusion": "pass",
+      "keyboard_menu_dialog": "pass",
+      "local_intent_events": "pass",
+      "callback_adapter_deduplication": "pass",
+      "uncaught_js_errors": [],
+      "status": "pass"
+    },
+    {
+      "viewport": "1440x1000",
+      "initial": {
+        "width": 1440,
+        "inner": 1440,
+        "cls": 0,
+        "broken": 0
+      },
+      "booking_classification": "booking_completed_unclassified",
+      "synthetic_message_deduplication": "pass",
+      "wrong_origin_source_rejection": "pass",
+      "campaign_allowlist_and_pii_exclusion": "pass",
+      "keyboard_menu_dialog": "pass",
+      "local_intent_events": "pass",
+      "callback_adapter_deduplication": "pass",
+      "uncaught_js_errors": [],
+      "status": "pass"
+    }
+  ]
+}
