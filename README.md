@@ -1,124 +1,358 @@
+
 # Support.Monster — Technical Web Growth Engineer Case Study
 
-## Project overview
+## Project Overview
 
-This project proposes a new commercial service page for Managed AI Customer Support at `/managed-ai-customer-support/`.
+This project introduces a dedicated commercial service page for Managed AI Customer Support, with the proposed production URL `/managed-ai-customer-support/`.
 
-The page is based on the supplied website snapshot and Google Search Console (GSC) export. It uses Support.Monster's existing dark theme, logo, navigation, footer and icon renderer, with a page-specific stylesheet and vanilla JavaScript.
+The primary objective is to generate qualified business leads through organic search by combining technical SEO, conversion rate optimization (CRO), scalable content strategies, and analytics tracking.
 
-The source uses one readable, semantic HTML document with separate CSS, JavaScript and image folders. It is served directly as static HTML; no build step or frontend framework is required. Relevant original-site URLs are retained. The package does not include backend secrets, raw GSC files, font files or production GTM IDs.
+The page is based on the supplied website snapshot and Google Search Console (GSC) export. It maintains Support.Monster's existing branding, dark theme, navigation, footer, visual language, and product positioning.
+
+The website uses semantic HTML, separate CSS and JavaScript files, and a lightweight architecture without requiring a frontend framework or build process.
 
 This is an independent interview prototype, not an official production release.
 
+## Live Website and Repository
+
+- **Live Website:** https://support-monster-growth.vercel.app/
+- **GitHub Repository:** https://github.com/anas-imtiaz/support-monster-growth
+- **Proposed Production URL:** https://support.monster/managed-ai-customer-support/
+
+## Project Objectives
+
+- Increase visibility for commercially relevant search queries.
+- Reduce dependency on homepage-driven organic traffic.
+- Attract qualified B2B customers.
+- Improve deployment review, callback, and AI demo conversion paths.
+- Establish a scalable organic growth strategy.
+- Measure visitor interactions and confirmed conversions accurately.
+
 ## Deliverables
 
-- [Growth plan](GROWTH_PLAN.md) — GSC diagnosis, 90-day SEO roadmap, programmatic SEO and AEO/E-E-A-T strategy.
-- [Tracking specification](TRACKING_SPEC.md) — event definitions, implementation, attribution and diagnostic checks.
-- [QA report](QA_REPORT.md) — local test results and remaining live verification.
+- [Growth Plan](GROWTH_PLAN.md) — GSC analysis, 90-day SEO roadmap, programmatic SEO, and AEO/E-E-A-T strategy.
+- [Tracking Specification](TRACKING_SPEC.md) — GA4/GTM event definitions, data-layer implementation, attribution, and diagnostic checks.
+- [QA Report](QA_REPORT.md) — Technical testing, validation results, and production verification requirements.
+- Complete landing page source code.
+- Technical SEO configuration, including structured data, robots.txt, and sitemap.xml.
 
-## Preview locally (Windows / macOS)
+## Technology Stack
 
-Open `index.html` directly in Chrome, or use VS Code / Cursor Live Server. For a local HTTP server, open a terminal in this folder and run:
+| Technology | Purpose |
+|---|---|
+| HTML5 | Semantic page structure |
+| CSS3 | Styling and responsive layouts |
+| Vanilla JavaScript | Interactions and event tracking |
+| JSON-LD | Structured data |
+| GA4/GTM Data Layer | Analytics and conversion tracking |
+| GitHub | Source code and documentation |
+| Vercel | Website deployment |
+
+No frontend framework, npm installation, database, or build process is required to run the website.
+
+## Technical SEO
+
+The landing page includes:
+
+- Optimized page title and meta description.
+- Canonical URL.
+- Open Graph metadata.
+- Semantic HTML5 elements.
+- Structured heading hierarchy.
+- Responsive and mobile-friendly design.
+- Descriptive image alternative text.
+- XML sitemap.
+- Robots.txt configuration.
+- Relevant internal and external links.
+- Buyer-focused FAQs and comparison content.
+
+### Structured Data
+
+The following Schema.org types are included:
+
+- Organization
+- Service
+- BreadcrumbList
+- FAQPage
+
+Structured data is designed to reflect the visible page content and support search engine understanding.
+
+## Conversion Strategy
+
+The landing page prioritizes three primary customer actions:
+
+1. Book a 30-Minute Deployment Review.
+2. Request a Phone Callback.
+3. Try the Live AI Agent.
+
+These conversion paths are supported by service explanations, integration capabilities, comparison content, frequently asked questions, and relevant trust signals.
+
+The implementation distinguishes visitor interest from confirmed business conversions to avoid inaccurate lead reporting.
+
+## Organic Growth Strategy
+
+The proposed 90-day strategy focuses on:
+
+- Commercial search intent.
+- Optimization of existing high-value pages.
+- Development of dedicated service and integration pages.
+- Programmatic SEO through verified integration content.
+- Answer Engine Optimization (AEO).
+- Generative Engine Optimization (GEO).
+- E-E-A-T and technical credibility.
+- Internal linking and conversion optimization.
+- Weekly performance and lead-quality measurement.
+
+The complete strategy, page priorities, implementation timeline, and programmatic SEO blueprint are documented in [GROWTH_PLAN.md](GROWTH_PLAN.md).
+
+## Analytics and Conversion Tracking
+
+The website includes a JavaScript data-layer implementation designed for GA4 and Google Tag Manager.
+
+### Primary Events
+
+| Event | Purpose |
+|---|---|
+| `book_deployment_review` | Confirmed deployment review booking |
+| `request_phone_callback` | Accepted callback request |
+| `start_live_ai_demo` | Live AI demo launch intent |
+| `whatsapp_or_social_chat_click` | Social or WhatsApp interaction |
+
+### Supporting Events
+
+| Event | Purpose |
+|---|---|
+| `cta_click` | CTA interaction |
+| `booking_widget_open` | Booking dialog interaction |
+| `booking_slot_selected` | Scheduling slot selection |
+| `booking_completed_unclassified` | Booking through an unverified event type |
+| `callback_handoff` | Outbound callback interaction |
+| `faq_expand` | FAQ engagement |
+| `content_scroll` | Scroll-depth tracking |
+| `booking_widget_error` | Booking widget error detection |
+
+The tracking implementation supports:
+
+- Page-level attribution.
+- UTM campaign tracking.
+- CTA location identification.
+- Conversion classification.
+- Duplicate confirmation prevention.
+- Personal information exclusion from analytics events.
+
+Production GA4/GTM activation and confirmed lead reporting require authorized access to the relevant analytics accounts and service providers.
+
+For implementation details, see [TRACKING_SPEC.md](TRACKING_SPEC.md).
+
+## Mobile Lighthouse Results
+
+The mobile Lighthouse audit returned the following results:
+
+| Category | Score |
+|---|---:|
+| Performance | 92/100 |
+| Accessibility | 100/100 |
+| Best Practices | 100/100 |
+| SEO | 100/100 |
+
+All four categories meet the assignment's minimum Lighthouse score requirement of 90.
+
+The Lighthouse report is provided separately with the case study submission.
+
+## Quality Assurance
+
+Technical testing covered:
+
+- Responsive layouts across four viewport widths.
+- Mobile navigation.
+- FAQ interactions.
+- Booking dialog functionality.
+- Keyboard interaction and focus restoration.
+- CTA event tracking.
+- UTM attribution and filtering.
+- Synthetic booking confirmation.
+- Duplicate event prevention.
+- Personal information exclusion.
+- JavaScript error monitoring.
+- Page overflow and layout stability.
+
+Local Chromium testing recorded an initial cumulative layout shift (CLS) of 0.
+
+Local synthetic tests are separate from live provider verification and Lighthouse performance measurements.
+
+Actual booking and callback confirmation requires authorized production testing.
+
+Additional details are available in [QA_REPORT.md](QA_REPORT.md).
+
+## Preview Locally
+
+The website can be previewed using any of the following methods:
+
+### Option 1 — Open Directly
+
+Open `index.html` in a web browser.
+
+### Option 2 — VS Code Live Server
+
+Open the project folder in VS Code and launch `index.html` using the Live Server extension.
+
+### Option 3 — Local HTTP Server
+
+If Python is installed, run the following command from the project directory:
 
 ```bash
 python -m http.server 8080
 ```
 
-Open [https://support-monster-growth.vercel.app/](https://support-monster-growth.vercel.app/). No npm installation or build is needed. Internet access is required for Google Fonts and external product experiences. Screenshots are offline previews with fallback fonts.
+Open:
 
-## Deploy to Vercel
-
-1. Confirm permission to publish the supplied assets, brand and summarized GSC findings. Do not publish raw CSVs or credentials.
-2. Push the contents of this folder to a public GitHub repository, then import it into Vercel.
-3. Set Framework Preset to **Other**, Root Directory to the repository root, leave Build Command empty, and use `.` as Output Directory (the folder containing index.html). No install command is needed.
-4. Once the real public HTTPS URL is known, replace `https://support-monster-growth.vercel.app` in `index.html` and `sitemap.xml` with the deployment origin, commit and redeploy. The assessment page lives at `/`; its proposed production path remains `/managed-ai-customer-support/`.
-5. Keep `noindex, follow` by default to avoid a competing indexed prototype. If Bykea authorizes an indexable assessment, change the robots meta tag in `index.html` to `index, follow` and append `Sitemap: https://YOUR-DOMAIN/sitemap.xml` to `robots.txt`, using the real domain. This affects Lighthouse SEO. Do not submit the preview sitemap to search engines without approval.
-6. For an approved dedicated 30-minute Calendly event, update all `https://calendly.com/maayr` links in `index.html` to the verified event URL and change `data-booking-verified="false"` to `true` on the HTML element. Otherwise retain the generic classification.
-
-For production integration, update the page URL and schema to `https://support.monster/managed-ai-customer-support/` and merge the sitemap and robots rules into the existing website. Do not overwrite their site-wide files.
-
-## Verification before submission
-
-### Public URL and technical SEO
-
-- Publish the GitHub repository and Vercel deployment; neither has been created in this environment.
-- Confirm HTTPS, HTTP 200, canonical, robots.txt, sitemap.xml, Google Fonts and original-site links.
-- Validate the deployed schema with Schema Markup Validator and Google Rich Results Test. Not every schema type is eligible for rich results.
-- Test keyboard navigation, focus, responsive layout, text zoom and contrast.
-
-### Mobile Lighthouse
-
-The assignment requires 90+ in Performance, Accessibility, Best Practices and SEO, with CLS 0. No Lighthouse score was measured because browser networking and the npm registry were unavailable.
-
-Open the deployed page in Chrome Incognito, then go to **DevTools → Lighthouse → Mobile**. Select all four categories, run the audit, fix any findings and export the HTML or JSON report. If noindex is intentional, agree on the test configuration with the evaluator.
-
-Optional CLI command:
-
-```bash
-npx lighthouse "https://YOUR-DOMAIN/" --output=html --output-path=reports/lighthouse-mobile.html
+```text
+http://localhost:8080/
 ```
 
-### Live conversions and tracking
+No additional packages or build commands are required to preview the website.
 
-- Verify the Calendly event, 30-minute availability, embed and actual success messages. A generic profile booking is classified as unclassified, not a deployment review.
-- Verify callback and demo anchors, provider integration and end-to-end attribution using authorized test data. Do not send real requests without permission.
-- Connect GA4/GTM only with approved access. No production account is currently connected.
-- Confirm partner status and product claims before indexing.
+Internet access is required for Google Fonts and external product experiences.
 
-Local Chromium tests passed at four viewport widths, with observed initial CLS 0, no uncaught JavaScript errors or page overflow. Menu, FAQ, dialog, intent tracking, synthetic booking confirmation, deduplication and attribution filtering were tested. These are offline checks, not live performance or Lighthouse results.
+## Deployment
 
-## Project structure
+The website is deployed on Vercel through the public GitHub repository.
+
+### Deployment Configuration
+
+| Setting | Configuration |
+|---|---|
+| Hosting Platform | Vercel |
+| Framework Preset | Other |
+| Root Directory | Repository root |
+| Build Command | Not required |
+| Install Command | Not required |
+| Output Directory | `.` |
+| Deployment URL | https://support-monster-growth.vercel.app/ |
+
+The canonical URL and sitemap reference the public Vercel deployment.
+
+The proposed production URL remains:
+
+```text
+https://support.monster/managed-ai-customer-support/
+```
+
+Production integration should update the canonical URL and relevant structured data, and merge the page into the existing Support.Monster sitemap.
+
+The assessment website should not be submitted for search indexing without appropriate authorization. Its robots configuration should reflect the agreed assessment and indexing requirements.
+
+## Project Structure
 
 ```text
 support-monster-growth/
-├── index.html                  # Complete page, metadata and JSON-LD
+├── index.html
 ├── assets/
-│   ├── css/                    # Original theme and page styles
-│   ├── js/                     # Navigation, booking, analytics and icons
-│   └── images/                 # Logos and images
+│   ├── css/
+│   ├── js/
+│   └── images/
+├── scripts/
+│   └── qa-final.py
+├── reports/
 ├── robots.txt
 ├── sitemap.xml
-├── scripts/qa-final.py         # Optional offline regression tests
-├── reports/                    # Test evidence and screenshots
 ├── GROWTH_PLAN.md
 ├── TRACKING_SPEC.md
 ├── QA_REPORT.md
 ├── README.md
+├── .editorconfig
+├── .gitignore
 └── vercel.json
 ```
 
-### Where to make changes
+## Source Code Reference
 
-| Task | File |
+| Component | File |
 |---|---|
-| Edit content, metadata and schema | `index.html` |
+| Page content, metadata and schema | `index.html` |
 | Navigation styles | `assets/css/header.css` |
-| Page styles and responsive rules | `assets/css/managed.css` |
+| Page styles and responsiveness | `assets/css/managed.css` |
 | Original brand styles | `assets/css/custom.v_7.css`, `assets/css/home.v_30.css` |
 | Mobile navigation | `assets/js/navigation.js` |
-| Booking behavior | `assets/js/page.js` |
+| Booking functionality | `assets/js/page.js` |
 | Analytics and attribution | `assets/js/tracking.js` |
 | Image assets | `assets/images/` |
+| SEO crawler configuration | `robots.txt` |
+| XML sitemap | `sitemap.xml` |
 
-The original brand styles and icon renderer are preserved. The new code is formatted and commented. Keep visible FAQ answers synchronized with the FAQPage JSON-LD in `index.html`.
+The original brand styles and icon renderer are preserved. Visible FAQ content should remain synchronized with the FAQPage JSON-LD implementation.
 
-## AI workflow note (draft)
+## AI Workflow Note
 
-- Used ChatGPT to inspect the supplied GSC data and website source, identify the commercial content gap and draft the service page and growth plan.
-- Used AI-assisted coding to reuse the existing design system and organize the page into semantic HTML sections, scoped CSS, separate JavaScript files and structured data, without a build step.
-- Used an offline Chromium test harness to check layout and event behavior. The implementation was refined to correct a missing icon, replace the plain iframe with Calendly's official embed and separate CTA intent from confirmed leads.
-- [Add the deployment, live functionality, product-claim verification and Lighthouse checks you personally completed.]
+- Conducted Google Search Console data analysis to identify organic growth opportunities, using ChatGPT to support strategic evaluation and validate the landing page approach.
+- Used AI-assisted development to build the page while maintaining Support.Monster's existing branding, visual language, and product positioning.
+- Manually refined the code structure, technical SEO, conversion paths, analytics tracking, and documentation.
+- Deployed the website, validated structured data, tested CTA interactions and UTM attribution, and verified mobile Lighthouse scores.
 
-Update this note before submission. Only mention tools you actually used and checks you personally performed.
+## Optional Automated QA
 
-## Reproduce local QA (optional)
+Python and browser-testing libraries are used exclusively for optional local quality assurance. They are not required to run or deploy the website.
 
-The static website has no package dependencies. To reproduce the offline tests, install Python, `playwright`, `beautifulsoup4` and Chromium. Then run:
+The automated testing environment uses:
+
+- Python
+- Playwright
+- BeautifulSoup4
+- Chromium
+
+To reproduce the local regression tests, install the required testing libraries:
+
+```bash
+pip install playwright beautifulsoup4
+```
+
+Install Chromium:
+
+```bash
+python -m playwright install chromium
+```
+
+Run the test script:
 
 ```bash
 python scripts/qa-final.py
 ```
 
-Set `CHROMIUM_PATH` to the browser executable if necessary. The tests inline local assets and simulate provider events without contacting production.
+Set `CHROMIUM_PATH` if a custom browser executable is required.
 
-A separate fixture used a fake scheduling path to test the dedicated-event code branch. It is not included in the deployed page.
+The tests simulate provider events without contacting production services. Synthetic confirmation tests do not represent actual customer bookings or accepted callback requests.
+
+## Production Integration Requirements
+
+The following items require authorized production access:
+
+- Verification of the dedicated 30-minute Calendly event.
+- Booking and callback provider integration.
+- Confirmed lead reporting.
+- Production GA4 and GTM configuration.
+- Cross-domain attribution where applicable.
+- CRM lead qualification and reconciliation.
+- Verification of product and partner claims.
+- Approval of production URLs and indexing configuration.
+
+Until a dedicated scheduling event is verified, generic Calendly bookings remain classified as unconfirmed meeting types.
+
+## Data Privacy
+
+The repository does not include:
+
+- Raw Google Search Console CSV exports.
+- Backend credentials.
+- API secrets.
+- Production analytics account IDs.
+- Customer personal information.
+
+Analytics events are designed to exclude personal information such as names, email addresses, phone numbers, and raw booking identifiers.
+
+## Author
+
+**Anas Imtiaz**
+
+Technical Web Growth Engineer Case Study
+
+Submitted for Bykea — Support.Monster.

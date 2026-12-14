@@ -170,4 +170,4 @@ Monitor commercial query coverage and a repeatable set of answer-engine queries.
 - Engineering: verify booking, callback and demo endpoints and permissions.
 - Analytics: approve consent and GA4/GTM access.
 
-The interview prototype remains noindex until authorized. It is not a replacement for the production site. When integrating into production, merge the new page into the existing sitemap instead of replacing it.
+The interview prototype is publicly deployed for assessment purposes and is not a replacement for the production website. Search engine indexing should remain subject to Bykea's authorization. When integrating into production, merge the new page into the existing sitemap instead of replacing it.

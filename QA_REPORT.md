@@ -1,6 +1,6 @@
 # Quality Assurance Report
 
-**Scope:** Pre-deployment checks for the interview prototype.
+**Scope:** Local testing, public deployment, mobile Lighthouse evaluation, and remaining production verification requirements for the interview prototype.
 
 ## 1. Verified locally
 
@@ -34,25 +34,47 @@ Reproduce using `python scripts/qa-final.py` (see [README](README.md)).
 
 ### Test limitations
 
-Direct file and HTTP browser navigation were blocked by the sandbox policy. Relative asset paths were checked on disk; the browser checks use the offline inline harness. Verify normal browser loading on your own computer before deployment.
+Direct file and HTTP browser navigation were blocked by the sandbox policy. Relative asset paths were checked on disk; the browser checks use the offline inline harness. The prototype is now publicly deployed on Vercel. Local offline test results are separate from live deployment and provider verification.
 
 The harness uses local assets inlined into an offline browser document and synthetic provider messages. External fonts and live provider responses were not tested. The separate fixture uses a fake scheduling URL purely for testing and is not present in the final preview page.
 
-## 2. Pending live checks
+## 2. Deployment and Live Verification
 
-These checks require the candidate or product owner's access. They are not marked as completed.
-
-| Check | Acceptance |
+| Check | Status |
 |---|---|
-| Live website inspection | Confirm product URLs, canonical coverage, existing sitemap/robots, partner claims and correct scheduling event. Live fetch attempts were unsuccessful. |
-| Public deployment | Approved GitHub assets, public URL without login, HTTPS 200 and correct stable canonical. |
-| Booking/callback/demo | Approved test booking and callback; real demo connection; verify provider events and cross-domain attribution. Generic scheduling profile is not treated as a specific 30-minute review. |
-| GTM/GA4 | Use approved property, consent setup, exact event tags and DebugView; no PII; reconcile leads with CRM. |
-| Schema validator | Validate actual deployed JSON-LD; FAQ eligibility is not guaranteed. |
-| Mobile Lighthouse | 90+ in Performance, Accessibility, Best Practices, SEO and CLS 0; export real report. No score is claimed. |
+| Public GitHub repository | Completed |
+| Public Vercel deployment | Completed |
+| Canonical and Open Graph URLs | Updated to the deployment URL |
+| Robots.txt and sitemap.xml | Configured |
+| Structured data | Included; deployed validation as reported in the submission |
+| CTA interactions | Tested |
+| UTM attribution | Tested |
+| Original website inspection | Live access could not be verified during the initial audit |
+| Booking and callback confirmation | Requires authorized provider-level verification |
+| Production GTM/GA4 | Requires approved account access |
+| CRM lead qualification | Requires production integration |
 
-## 3. Indexing before deployment
+### Mobile Lighthouse Results
 
-The default page is noindex to protect the company's live website. Configure the real HTTPS URL in the HTML and sitemap before publication. For an authorized indexable assessment, change the robots meta tag to `index, follow` and advertise the sitemap in robots.txt before auditing.
+| Category | Score |
+|---|---:|
+| Performance | 92/100 |
+| Accessibility | 100/100 |
+| Best Practices | 100/100 |
+| SEO | 100/100 |
 
-Do not publish a competing indexed duplicate without permission.
+All four categories meet the assignment's minimum Lighthouse score requirement of 90.
+
+The Lighthouse report is provided separately with the case study submission.
+
+## 3. Deployment and Indexing
+
+The prototype is publicly deployed at:
+
+https://support-monster-growth.vercel.app/
+
+The canonical URL, Open Graph metadata, and XML sitemap reference the public deployment URL.
+
+This website is an independent assessment prototype. Search engine indexing and production integration remain subject to Bykea's authorization.
+
+Do not submit a competing prototype to search engines without permission.

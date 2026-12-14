@@ -151,7 +151,9 @@ The tests cover menu and FAQ interactions, dialog focus restoration, outbound ev
 
 These are synthetic events, not actual provider deliveries. External networking was blocked, and no lead was submitted. The results are not Lighthouse scores or live integration validation.
 
-After deployment, run the mobile Lighthouse audit and repeat the checks in the live browser. Verify actual provider successes, no PII and no duplicate events before submission.
+The prototype has been deployed on Vercel and audited using mobile Lighthouse, achieving scores of 92 in Performance and 100 in Accessibility, Best Practices, and SEO.
+
+Production-level booking and callback confirmation, provider integration, and end-to-end lead attribution remain subject to authorized verification.
 
 ## 4. Production integration handoff
 

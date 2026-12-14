@@ -383,6 +383,7 @@
   margin-top: 16px;
   font-size: 14px;
   font-weight: 600;
+  margin-left: 20px;
   text-underline-offset: 3px;
 }
 
@@ -780,6 +781,9 @@
   }
   .mg-page .sm-footer-grid {
     gap: 24px;
+  }
+  .mg-card a:not(.mg-btn) {
+    margin-left: 0;
   }
 }
 
